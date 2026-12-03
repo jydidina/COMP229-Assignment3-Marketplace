@@ -59,14 +59,13 @@ Marketplace/
 └── app.js
 ```
 
-## GitHub submission
-After creating an empty repository on GitHub, push this project:
+## GitHub repository
+This project is published at:
+<https://github.com/jydidina/COMP229-Assignment3-Marketplace>
+
+To re-push after changes:
 ```bash
-git init
 git add .
-git commit -m "COMP229 Assignment 3: Marketplace Express REST APIs + MongoDB"
-git remote add origin https://github.com/<your-account>/<your-repository>.git
-git branch -M main
-git push -u origin main
+git commit -m "update"
+git push
 ```
-Then paste the repository link into the assignment Word document (Section 2, GitHub link).
