@@ -1,0 +1,18 @@
+#!/usr/bin/env node
+// bin/www - start the HTTP server
+const app = require('../app');
+const http = require('http');
+
+const port = process.env.PORT || 3000;
+app.set('port', port);
+
+const server = http.createServer(app);
+
+server.listen(port, () => {
+  console.log(`Marketplace server running on http://localhost:${port}`);
+});
+
+server.on('error', (err) => {
+  console.error('Server error:', err.message);
+  process.exit(1);
+});
